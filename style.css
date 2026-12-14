@@ -1,0 +1,302 @@
+/* ==========================================
+   Levi Geller - Portfolio
+   Shared stylesheet for index.html (About Me)
+   and mywork.html (My Work)
+   ========================================== */
+
+/* ---------- Color palette ---------- */
+/* Purple and red match the colors in my R charts */
+:root {
+  --paper: #FAF8F5;
+  --card: #FFFFFF;
+  --ink: #1E1A24;
+  --muted: #5D5866;
+  --line: #DDD8E2;
+  --purple: #7B26CB;
+  --purple-soft: #EFE5FA;
+  --red: #CC2629;
+}
+
+/* ---------- Page basics ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--purple);
+  font-weight: bold;
+}
+
+a:hover {
+  color: var(--red);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  background-color: var(--ink);
+  color: white;
+  padding: 18px 24px;
+  border-bottom: 6px solid var(--purple);
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.4rem;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  padding-bottom: 4px;
+}
+
+nav a:hover,
+nav a.current {
+  color: white;
+  border-bottom: 3px solid var(--red);
+}
+
+/* ---------- Main content area ---------- */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+}
+
+.page-intro h2 {
+  font-size: 2.4rem;
+  margin: 0 0 8px;
+}
+
+.page-intro p {
+  color: var(--muted);
+  margin-top: 0;
+}
+
+/* Small table of contents on the My Work page */
+.jump-links {
+  background-color: var(--purple-soft);
+  padding: 14px 20px;
+  margin: 20px 0 8px;
+}
+
+.jump-links a {
+  margin-right: 18px;
+}
+
+/* ---------- Project sections ---------- */
+.project {
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-top: 8px solid var(--purple);
+  padding: 28px;
+  margin: 28px 0;
+}
+
+.project.red {
+  border-top-color: var(--red);
+}
+
+.project h2 {
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.project-type {
+  margin: 0 0 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.caption {
+  max-width: 720px;
+}
+
+/* Embedded projects (p5.js and Strudel) */
+.embed {
+  width: 100%;
+  border: 2px solid var(--ink);
+  background-color: #000;
+  margin: 12px 0;
+}
+
+/* My p5.js canvas is 600 x 600 */
+.embed.art {
+  max-width: 640px;
+  height: 640px;
+}
+
+.embed.song {
+  height: 560px;
+}
+
+.open-link {
+  display: inline-block;
+  background-color: var(--ink);
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+}
+
+.open-link:hover {
+  background-color: var(--purple);
+  color: white;
+}
+
+.tip {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* R chart figures */
+figure {
+  margin: 28px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+figure img {
+  display: block;
+  border: 1px solid var(--line);
+}
+
+figcaption {
+  margin-top: 10px;
+  max-width: 720px;
+}
+
+figcaption strong {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+}
+
+/* ---------- About Me page ---------- */
+/* .chill and .alert-box come from my original About Me page,
+   restyled to match the portfolio colors */
+.chill {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--purple);
+  background-color: var(--purple-soft);
+  border: 5px dotted var(--purple);
+  padding: 6px 18px;
+  margin: 0 0 24px;
+}
+
+.page-intro .intro-text {
+  color: var(--ink);
+  font-size: 1.15rem;
+}
+
+.class-list {
+  list-style: none;
+  padding: 0;
+  max-width: 480px;
+}
+
+.alert-box {
+  background-color: var(--card);
+  color: var(--red);
+  font-weight: bold;
+  border: 2px dashed var(--red);
+  padding: 8px 14px;
+  margin-bottom: 8px;
+}
+
+details {
+  margin-top: 20px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  padding: 12px 16px;
+  max-width: 480px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cta {
+  background-color: var(--purple-soft);
+  border-left: 8px solid var(--purple);
+  padding: 18px 22px;
+  margin-top: 28px;
+}
+
+/* ---------- Reflection ---------- */
+.reflection {
+  background-color: var(--ink);
+  color: white;
+  padding: 28px;
+  margin-top: 40px;
+}
+
+.reflection h2 {
+  margin-top: 0;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 20px;
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-right: 16px;
+  }
+
+  .project {
+    padding: 18px;
+  }
+
+  .embed.art,
+  .embed.song {
+    height: 400px;
+  }
+}

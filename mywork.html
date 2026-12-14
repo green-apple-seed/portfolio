@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Levi Geller | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">Levi Geller | Portfolio</h1>
+      <nav>
+        <a href="index.html">About Me</a>
+        <a href="mywork.html" class="current">My Work</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h2>My Work</h2>
+      <p>Three projects I made with code this semester: visual art, music, and data.</p>
+    </section>
+
+    <div class="jump-links">
+      Jump to:
+      <a href="#art">Generative Art</a>
+      <a href="#song">Strudel Song</a>
+      <a href="#data">R Data Visualizations</a>
+      <a href="#reflection">Reflection</a>
+    </div>
+
+    <!-- ========== 1. Generative Art ========== -->
+    <section class="project" id="art">
+      <p class="project-type">Generative Art &middot; p5.js</p>
+      <h2>Grumpy Monster Faces</h2>
+      <p class="caption">This sketch draws an angry monster face with yellow eyes, slanted eyebrows, and sharp teeth. Each time it runs, the skin color, eye size, eyebrow angle, and number of teeth are chosen at random, so every face comes out a little different. I learned how to use <code>random()</code> with a range and a <code>for</code> loop to draw the teeth.</p>
+
+      <iframe class="embed art"
+        src="https://editor.p5js.org/lageller/full/r_Xp_VxBL"
+        title="Generative art piece Grumpy Monster Faces by Levi Geller, made in p5.js"></iframe>
+      <p class="tip">Click the face to make a new one.</p>
+
+      <p>
+        <a class="open-link" href="https://editor.p5js.org/lageller/sketches/r_Xp_VxBL" target="_blank">Open the art piece in the p5.js editor</a>
+      </p>
+    </section>
+
+    <!-- ========== 2. Strudel Song ========== -->
+    <section class="project red" id="song">
+      <p class="project-type">Music &middot; Strudel</p>
+      <h2>Crows in the Storm</h2>
+      <p class="caption">This is a sad rap beat that starts quiet with piano, crow calls, and two thunder strikes, then builds as 808 drums, bass, an amen break, and electric zaps come in. After a friend told me my first version was too short and didn't go anywhere, I grew it from 3 layers to 8 and used <code>.mask()</code> to bring each track in at a different time. My first try had over 20 layers and made Strudel lag, so I learned that more layers isn't always better.</p>
+
+      <iframe class="embed song"
+        src="https://strudel.cc/#c2FtcGxlcygnZ2l0aHViOnRpZGFsY3ljbGVzL2RpcnQtc2FtcGxlcycpCnNldGNwbSgxMzkvNCkKCmNvbnN0IGJlYXRTZWN0aW9uID0gIjwwITQgMSExMj4iCmNvbnN0IGRyb3BTZWN0aW9uID0gIjwwITggMSE4PiIKY29uc3Qgc2lsZW5jZSA9ICI8MSAwIDEgMCAxITEyPiIKY29uc3QgdGh1bmRlckJhcnMgPSAiPDAgMSAwIDEgMCExMj4iCmNvbnN0IGNob3JkUm9vdHMgPSAiPC0yIC0xIDAgLTM%2BIgpjb25zdCBjaG9yZHMgPSAiPFstMiwwLDJdIFstMSwxLDNdIFswLDIsNF0gWy0zLC0xLDFdPiIKY29uc3QgaG9vayA9ICI8WzdAMyA2IDdAMiA5QDJdIFs4QDMgNyA2QDRdIFs3QDMgNiA0QDIgNiA3XSBbOEAyIDZAMiA0QDRdPiIKY29uc3Qga2lja1JoeXRobSA9ICI8W3hANiB4QDQgeEA2XSBbeEAzIHhANyB4QDMgeEAzXT4iCgp0aHVuZGVyOiBzdGFjaygKICAgIHMoIndoaXRlIikKICAgICAgLm1hc2sodGh1bmRlckJhcnMpCiAgICAgIC5ocGYoMTIwMCkKICAgICAgLmRlY2F5KC4xNSkuc3VzdGFpbigwKQogICAgICAuc2hhcGUoLjcpCiAgICAgIC5nYWluKDEuMikKICAgICAgLm9mZigxLzMyLCB4ID0%2BIHguZ2FpbiguNykpCiAgICAgIC5vZmYoMS8xNiwgeCA9PiB4LmdhaW4oLjUpKSwKICAgIHMoImJyb3duIikKICAgICAgLm1hc2sodGh1bmRlckJhcnMpCiAgICAgIC5hdHRhY2soLjAyKS5kZWNheSgxLjYpLnN1c3RhaW4oMCkucmVsZWFzZSgxKQogICAgICAubHBmKDMwMCkKICAgICAgLnNoYXBlKC41KQogICAgICAuZ2FpbigxLjYpCiAgKQogIC5yb29tKC42KQoKcGlhbm86IHN0YWNrKAogICAgbihjaG9yZHMpLnN0cnVjdCgiW3hAMyB4QDMgeEAyXSIpLmdhaW4oLjMpLAogICAgbihob29rKS5nYWluKC41KQogICkKICAuc2NhbGUoIkM0Om1pbm9yIikKICAucygicGlhbm8iKQogIC5jbGlwKDEpCiAgLmxwZigiPDgwMCE0IDYwMDAhMTI%2BIikKICAucm9vbSguNCkKICAubWFzayhzaWxlbmNlKQoKcGFkOiBuKGNob3JkcykKICAuc2NhbGUoIkMzOm1pbm9yIikKICAucygic2F3dG9vdGgiKQogIC5hdHRhY2soLjQpLnJlbGVhc2UoLjQpCiAgLmxwZig5MDApCiAgLmdhaW4oLjE1KQogIC5tYXNrKHNpbGVuY2UpCgpkcnVtczogc3RhY2soCiAgICBzKCJiZCIpLnN0cnVjdChraWNrUmh5dGhtKS5nYWluKC44NSksCiAgICBzKCI8W34gfiBjcCB%2BXSEzIFt%2BIH4gY3AgW34gfiB%2BIGNwXV0%2BIikuZ2FpbiguNiksCiAgICBzKCJoaCo4IikucGx5KCI8MSAxIDEgWzEgMSAxIDEgMSAxIDIgNF0%2BIikuZ2FpbigiWy40IC4yNV0qNCIpCiAgKQogIC5iYW5rKCJSb2xhbmRUUjgwOCIpCiAgLmNsaXAoMSkKICAubWFzayhiZWF0U2VjdGlvbikKCmJhc3M6IG4oY2hvcmRSb290cykKICAuc3RydWN0KGtpY2tSaHl0aG0pCiAgLnNjYWxlKCJDMjptaW5vciIpCiAgLnMoInNpbmUiKQogIC5kZWNheSguOCkuc3VzdGFpbigwKQogIC5zaGFwZSguNSkKICAuZ2FpbiguNykKICAubWFzayhiZWF0U2VjdGlvbikKCmFtZW46IG4oIjxbMCAxIDIgMyA0IDUgNiA3XSBbMCAxIDIgMyBbNCAxMl0gNSBbMTQgNl0gN10gWzggOSAxMCAxMSAxMiAxMyAxNCAxNV0gWzAgWzEgMV0gMiB%2BIDEzIFsxMCAxMl0gWzYgMTRdIDE1XT4iKQogIC5zKCJhbWVuY3V0dXAiKQogIC5jbGlwKDEpCiAgLnNvbWV0aW1lc0J5KC4xNSwgeCA9PiB4LnBseSgyKSkKICAuaHBmKDMwMCkKICAuZ2FpbiguNCkKICAubWFzayhkcm9wU2VjdGlvbikKCmNyb3dzOiBzKCJjcm93KDwzIDU%2BLDgsPDAgMj4pIikKICAubihpcmFuZCg0KSkKICAuc3BlZWQocmFuZC5yYW5nZSguOCwgMS4yKSkKICAuZ2FpbiguNykKICAuc3VwZXJpbXBvc2UoeCA9PiB4LnNwZWVkKC41KS5scGYoOTAwKS5nYWluKC40NSkpCiAgLmNsaXAoNCkKICAucGFuKHJhbmQucmFuZ2UoLjMsIC43KSkKICAuZGVsYXkoLjI1KS5kZWxheXRpbWUoLjMyKS5kZWxheWZlZWRiYWNrKC40KQogIC5tYXNrKHNpbGVuY2UpCgplbGVjdHJpYzogc3RhY2soCiAgICBub3RlKCI8YzUgZzQgZWI1IGJiND4qOCIpCiAgICAgIC5zKCJzaW5lIikKICAgICAgLmZtKHNpbmUucmFuZ2UoMiwgMTIpLnNsb3coOCkpLmZtaCgzLjMpCiAgICAgIC5kZWNheSguMDUpLnN1c3RhaW4oMCkKICAgICAgLmRlZ3JhZGVCeSguNSkKICAgICAgLm1hc2soZHJvcFNlY3Rpb24pLAogICAgZnJlcSgiNjAsMTIwIikucygic2F3dG9vdGgiKS5scGYoNDAwKSwKICAgIHMoIndoaXRlIikuYXR0YWNrKDEuNikucmVsZWFzZSguMSkuaHBmKDIwMDApLm1hc2soIjwwITcgMSAwITg%2BIikKICApCiAgLmdhaW4oLjE1KQogIC5tYXNrKHNpbGVuY2Up"
+        title="Strudel song Crows in the Storm by Levi Geller"
+        allow="autoplay"></iframe>
+      <p class="tip">Press the play button in the editor above (or Ctrl + Enter) to start the song. Turn your volume down a little first, because the thunder is loud.</p>
+
+      <p>
+        <a class="open-link" href="https://strudel.cc/#c2FtcGxlcygnZ2l0aHViOnRpZGFsY3ljbGVzL2RpcnQtc2FtcGxlcycpCnNldGNwbSgxMzkvNCkKCmNvbnN0IGJlYXRTZWN0aW9uID0gIjwwITQgMSExMj4iCmNvbnN0IGRyb3BTZWN0aW9uID0gIjwwITggMSE4PiIKY29uc3Qgc2lsZW5jZSA9ICI8MSAwIDEgMCAxITEyPiIKY29uc3QgdGh1bmRlckJhcnMgPSAiPDAgMSAwIDEgMCExMj4iCmNvbnN0IGNob3JkUm9vdHMgPSAiPC0yIC0xIDAgLTM%2BIgpjb25zdCBjaG9yZHMgPSAiPFstMiwwLDJdIFstMSwxLDNdIFswLDIsNF0gWy0zLC0xLDFdPiIKY29uc3QgaG9vayA9ICI8WzdAMyA2IDdAMiA5QDJdIFs4QDMgNyA2QDRdIFs3QDMgNiA0QDIgNiA3XSBbOEAyIDZAMiA0QDRdPiIKY29uc3Qga2lja1JoeXRobSA9ICI8W3hANiB4QDQgeEA2XSBbeEAzIHhANyB4QDMgeEAzXT4iCgp0aHVuZGVyOiBzdGFjaygKICAgIHMoIndoaXRlIikKICAgICAgLm1hc2sodGh1bmRlckJhcnMpCiAgICAgIC5ocGYoMTIwMCkKICAgICAgLmRlY2F5KC4xNSkuc3VzdGFpbigwKQogICAgICAuc2hhcGUoLjcpCiAgICAgIC5nYWluKDEuMikKICAgICAgLm9mZigxLzMyLCB4ID0%2BIHguZ2FpbiguNykpCiAgICAgIC5vZmYoMS8xNiwgeCA9PiB4LmdhaW4oLjUpKSwKICAgIHMoImJyb3duIikKICAgICAgLm1hc2sodGh1bmRlckJhcnMpCiAgICAgIC5hdHRhY2soLjAyKS5kZWNheSgxLjYpLnN1c3RhaW4oMCkucmVsZWFzZSgxKQogICAgICAubHBmKDMwMCkKICAgICAgLnNoYXBlKC41KQogICAgICAuZ2FpbigxLjYpCiAgKQogIC5yb29tKC42KQoKcGlhbm86IHN0YWNrKAogICAgbihjaG9yZHMpLnN0cnVjdCgiW3hAMyB4QDMgeEAyXSIpLmdhaW4oLjMpLAogICAgbihob29rKS5nYWluKC41KQogICkKICAuc2NhbGUoIkM0Om1pbm9yIikKICAucygicGlhbm8iKQogIC5jbGlwKDEpCiAgLmxwZigiPDgwMCE0IDYwMDAhMTI%2BIikKICAucm9vbSguNCkKICAubWFzayhzaWxlbmNlKQoKcGFkOiBuKGNob3JkcykKICAuc2NhbGUoIkMzOm1pbm9yIikKICAucygic2F3dG9vdGgiKQogIC5hdHRhY2soLjQpLnJlbGVhc2UoLjQpCiAgLmxwZig5MDApCiAgLmdhaW4oLjE1KQogIC5tYXNrKHNpbGVuY2UpCgpkcnVtczogc3RhY2soCiAgICBzKCJiZCIpLnN0cnVjdChraWNrUmh5dGhtKS5nYWluKC44NSksCiAgICBzKCI8W34gfiBjcCB%2BXSEzIFt%2BIH4gY3AgW34gfiB%2BIGNwXV0%2BIikuZ2FpbiguNiksCiAgICBzKCJoaCo4IikucGx5KCI8MSAxIDEgWzEgMSAxIDEgMSAxIDIgNF0%2BIikuZ2FpbigiWy40IC4yNV0qNCIpCiAgKQogIC5iYW5rKCJSb2xhbmRUUjgwOCIpCiAgLmNsaXAoMSkKICAubWFzayhiZWF0U2VjdGlvbikKCmJhc3M6IG4oY2hvcmRSb290cykKICAuc3RydWN0KGtpY2tSaHl0aG0pCiAgLnNjYWxlKCJDMjptaW5vciIpCiAgLnMoInNpbmUiKQogIC5kZWNheSguOCkuc3VzdGFpbigwKQogIC5zaGFwZSguNSkKICAuZ2FpbiguNykKICAubWFzayhiZWF0U2VjdGlvbikKCmFtZW46IG4oIjxbMCAxIDIgMyA0IDUgNiA3XSBbMCAxIDIgMyBbNCAxMl0gNSBbMTQgNl0gN10gWzggOSAxMCAxMSAxMiAxMyAxNCAxNV0gWzAgWzEgMV0gMiB%2BIDEzIFsxMCAxMl0gWzYgMTRdIDE1XT4iKQogIC5zKCJhbWVuY3V0dXAiKQogIC5jbGlwKDEpCiAgLnNvbWV0aW1lc0J5KC4xNSwgeCA9PiB4LnBseSgyKSkKICAuaHBmKDMwMCkKICAuZ2FpbiguNCkKICAubWFzayhkcm9wU2VjdGlvbikKCmNyb3dzOiBzKCJjcm93KDwzIDU%2BLDgsPDAgMj4pIikKICAubihpcmFuZCg0KSkKICAuc3BlZWQocmFuZC5yYW5nZSguOCwgMS4yKSkKICAuZ2FpbiguNykKICAuc3VwZXJpbXBvc2UoeCA9PiB4LnNwZWVkKC41KS5scGYoOTAwKS5nYWluKC40NSkpCiAgLmNsaXAoNCkKICAucGFuKHJhbmQucmFuZ2UoLjMsIC43KSkKICAuZGVsYXkoLjI1KS5kZWxheXRpbWUoLjMyKS5kZWxheWZlZWRiYWNrKC40KQogIC5tYXNrKHNpbGVuY2UpCgplbGVjdHJpYzogc3RhY2soCiAgICBub3RlKCI8YzUgZzQgZWI1IGJiND4qOCIpCiAgICAgIC5zKCJzaW5lIikKICAgICAgLmZtKHNpbmUucmFuZ2UoMiwgMTIpLnNsb3coOCkpLmZtaCgzLjMpCiAgICAgIC5kZWNheSguMDUpLnN1c3RhaW4oMCkKICAgICAgLmRlZ3JhZGVCeSguNSkKICAgICAgLm1hc2soZHJvcFNlY3Rpb24pLAogICAgZnJlcSgiNjAsMTIwIikucygic2F3dG9vdGgiKS5scGYoNDAwKSwKICAgIHMoIndoaXRlIikuYXR0YWNrKDEuNikucmVsZWFzZSguMSkuaHBmKDIwMDApLm1hc2soIjwwITcgMSAwITg%2BIikKICApCiAgLmdhaW4oLjE1KQogIC5tYXNrKHNpbGVuY2Up" target="_blank">Open the song in Strudel</a>
+      </p>
+    </section>
+
+    <!-- ========== 3. R Data Visualizations ========== -->
+    <section class="project" id="data">
+      <p class="project-type">Data Visualization &middot; R</p>
+      <h2>Jujutsu Kaisen by the Numbers</h2>
+      <p class="caption">These three charts use episode data from TVmaze to look at how fans rated the anime <em>Jujutsu Kaisen</em> and which characters come up most in the episode summaries. I learned how to pull data from an API into R and how to turn it into a histogram, a line chart, and a bar chart. The most interesting part was seeing that the show's ratings really do go up over time.</p>
+
+      <figure>
+        <img src="images/ratings-histogram.png"
+          alt="Histogram of Jujutsu Kaisen episode ratings from TVmaze. The x-axis is episode rating from 7.0 to 9.6 and the y-axis is number of episodes. Most episodes fall between 7.8 and 8.8, with the tallest bar at 8.2 to 8.4 with 9 episodes. A smaller group sits between 9.2 and 9.4 with 6 episodes. One episode is an outlier near 7.1.">
+        <figcaption>
+          <strong>Chart 1: How Episodes Are Rated</strong>
+          This histogram counts how many episodes got each rating. Most episodes are rated between about 7.8 and 8.8, and only one episode scored below 7.5.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/ratings-over-time.png"
+          alt="Purple line chart titled Jujutsu Kaisen Gets Better as It Goes, showing the rating of each of 59 episodes in the order they aired. Early episodes are rated around 7.8 to 8.6. Later episodes are mostly between 8.5 and 9.5, with peaks of 9.5 at episode 40 and 9.6 at the last episode. Episode 50 is a sharp drop to 7.1, the lowest rating in the show.">
+        <figcaption>
+          <strong>Chart 2: Ratings Over Time</strong>
+          This line chart shows every episode's rating in the order it aired. Ratings climb from below 8 in the first episodes to above 9 near the end, with one big drop at episode 50.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/character-mentions.png"
+          alt="Bar chart titled Gojo Shows Up in the Most Episode Summaries, counting how many episode descriptions mention each character. Gojo is mentioned in 13, Sukuna in 5, Nobara in 3, and Megumi in 2. Bars alternate purple and red.">
+        <figcaption>
+          <strong>Chart 3: Who Gets Mentioned Most</strong>
+          This bar chart counts how many episode summaries mention each main character. Gojo appears in 13 summaries, more than Sukuna, Nobara, and Megumi combined.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ========== Reflection ========== -->
+    <section class="reflection" id="reflection">
+      <h2>Reflection</h2>
+      <p>One connection I see between my projects is that they all use code to turn a set of rules into something you can see or hear. In p5.js I used variables and <code>random()</code> to draw a different face each time, in Strudel I used patterns to build a song in layers, and in R I used data to make charts. The main skill I developed this semester was changing small parts of my code, running it again, and checking what changed. In the future I would like to keep practicing with these tools and try making larger projects.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Levi Geller &middot; INFO-I101 Final Project</p>
+  </footer>
+
+</body>
+</html>
